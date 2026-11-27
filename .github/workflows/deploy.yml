@@ -14,7 +14,7 @@ env:
   DOTNET_VERSION: "10.0.x"
   PROJECT_PATH: "Didaro.Mcp/Didaro.Mcp.csproj"
   PUBLISH_DIR: "publish"
-  AZURE_WEBAPP_NAME: "didaro-mcp"
+  AZURE_WEBAPP_NAME: "didaro-mcp-linux"
 
 jobs:
   build-and-deploy:
